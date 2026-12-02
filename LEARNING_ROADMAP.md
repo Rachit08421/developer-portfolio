@@ -172,8 +172,7 @@ Planned technologies:
 
 ## MENTOR
 
-Mentor currently not decided.
-
+kumar Rajesh
 Plan: Approach a faculty member or senior student for academic and technical guidance.
 
 ---

@@ -8,9 +8,8 @@ Updated: 4 December 2026
   - Say Hello, World! With Python
   - Python If-Else
   - Arithmetic Operators
-- Python (Basic) Skill Test: Submitted — result pending
-- Certificate: Pending
-
+  - Python (Basic) Skill Test: Passed
+  - Certificate: Downloaded
 ## 2. LeetCode
 - Profile: https://leetcode.com/u/Rachit0989/
 - Problems attempted:

@@ -10,11 +10,12 @@ Updated: 4 December 2026
   - Arithmetic Operators
   - Python (Basic) Skill Test: Passed
   - Certificate: Downloaded
+
 ## 2. LeetCode
 - Profile: https://leetcode.com/u/Rachit0989/
-- Problems attempted:
+- Problems solved:
   - Two Sum (#1) — Accepted
-  - Palindrome Number (#9) — Submitted, result to confirm
+  - Palindrome Number (#9) — Accepted
 - Language: Python3
 
 ## 3. freeCodeCamp
